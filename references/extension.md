@@ -1,6 +1,6 @@
 # 新运动扩展规范 / Extension contract
 
-目标：聚合运动，不制造多个彼此重复的独立技能。根 SKILL.md 保持短小路由；新运动的知识、术语、规则与示例放在 references 下，路径由根入口直接引用。不要把整套运动资料塞进根指令。不同运动共用 motion-grammar、video-directing、qc、model-adapters 和 resources。
+目标：聚合运动，不制造多个彼此重复的独立技能。根 SKILL.md 保持短小路由；新运动的知识、术语、规则与示例放在 references 下，路径由根入口直接引用。不要把整套运动资料塞进根指令。不同运动共用 motion-grammar、video-directing、interaction-mode、qc、model-adapters 和 resources。
 
 ## 新增步骤
 1. 确定运动正式名称、英文别名与歧义（如football=association football，American football另建）。
@@ -13,3 +13,6 @@
 
 ## 后续运动建议（尚未实现）
 网球、乒乓球、羽毛球、排球、棒球、高尔夫、橄榄球、田径、游泳等可独立扩展。拍类运动增加“击球面、握拍、拍面角度、来球旋转、击球时点、网与边界”；球类多人运动增加球权与攻防坐标；无球运动增加人体、器材与环境状态。不要从篮球或足球复制不适用的物理/规则。
+
+## 摄影模块扩展
+新增运动可根据实际需求建立该运动专属的 camera-angles、camera-movement、cinematography、shot-sequences、camera-qc 和 sound-design，采用稳定编号及独立路由；复用 interaction-mode 的AUTO/INTERACTIVE，不重复维护交互协议。足球当前暂用通用规则，独立摄影模块尚未实现。新增专项摄影方案必须区分真实比赛机位限制与电影编排拍摄，保留接触点和运动轨迹，并增加竖屏、跨轴、模型格式与音效回归案例。

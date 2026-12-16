@@ -48,3 +48,10 @@
 - [NBA Rose回顾](https://www.nba.com/news/a-dozen-roses-12-of-derrick-roses-best-career-games)、[NBA Rose变向终结](https://www.nba.com/watch/video/2017/10/10/20171010-handle-night-hotn)。
 - [NBA Jason Williams肘传](https://www.nba.com/watch/video/jason-williams-elbow-pass-in-the-2000-rising-stars-game)、[NBA Smitty](https://www.nba.com/watch/video/the-association-isaiah-thomas-breaks-down-the-art-of-the-smitty)。
 - 其他球星直接资料见 basketball-signatures.md 各条，B类为风格参考而非已核验招牌。 [正式FIBA 3×3](https://fiba3x3.basketball/en/rules.html) 与 [FIBA街球传统背景](https://www.fiba.basketball/en/news/fcom-3x3-v2-inside-fiba-3x3-rules-of-the-game)；街球宽松档位为本项目的创作约定，非统一判罚标准。
+
+
+## v0.4 摄影参考
+- [FIBA Venue Guide: Venue design](https://www.venueguide.fiba.basketball/vanue-design)：正式赛场摄影位置与场边手持摄影的设置参考。
+- [Behind the scenes with the Raptors broadcast crew](https://www.orilliamatters.com/local-sports/swish-go-behind-the-scenes-with-the-raptors-broadcast-crew-8024333)：职业篮球转播主机位、slash、tight与手持机位及现场声参考。
+- [Adobe: 180-degree rule](https://www.adobe.com/ph_fil/creativecloud/video/discover/what-is-the-180-degree-rule.html)、[Filmmakers Academy: Camera Composition](https://www.filmmakersacademy.com/blog-camera-180-degree-rule/)：摄影轴线与剪辑空间连续性参考。
+- 本仓库的8类机位、12种运镜、5套风格和8套分镜是面向AI视频的原创编排建议，不是NBA官方固定摄像机参数，也不代表特定视频模型已实测有效。交互模式为项目自定义协议。核查日期 2026-12-16。
