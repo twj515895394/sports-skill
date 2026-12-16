@@ -8,11 +8,11 @@ A model-independent Agent Skill for sports action research, biomechanics-inspire
 
 | 运动 | 基础及高级原子 | 组合 | 球星动作/风格索引 |
 |---|---:|---:|---:|
-| 篮球 Basketball | 137 | 34 | 22 |
+| 篮球 Basketball | 161 | 46 | 54 |
 | 足球 Football | 79 | 18 | 20 |
-| 合计 Total | 216 | 52 | 42 |
+| 合计 Total | 240 | 64 | 74 |
 
-篮球：控运/脚步24、投篮/终结33、传接与防守18、特色脚步/街球30、接球与无球进攻32。v0.2.0 新增比赛合法性规则与中英文俗称映射；南斯拉夫步只收录合法替代，计作一个检索及替代条目，并非独立标准技术。足球：盘带过人28、射门终结26、传接与防守25。部分球员风格索引为B类，尚未逐项核验；动作条目是文本知识，尚未在视频模型实际渲染验收。
+篮球：控运/脚步24、投篮/终结33、传接与防守18、特色脚步/街球30、接球与无球进攻32、后卫特色18、街球/表演6。v0.3.0 支持正式、正式3×3、非正式街球和花式表演四种规则档位；球星索引为技术/风格条目数，同一球员可有多条。v0.2.0 新增比赛合法性规则与中英文俗称映射；南斯拉夫步正式档位只收录合法替代，计作一个检索及替代条目，并非独立标准技术。足球：盘带过人28、射门终结26、传接与防守25。部分球员风格索引为B类，尚未逐项核验；动作条目是文本知识，尚未在视频模型实际渲染验收。
 
 ## Install / 安装
 ```bash
@@ -26,6 +26,9 @@ SKILL.md
 references/
   basketball-handling.md
   basketball-advanced.md
+  basketball-guard-moves.md
+  basketball-rule-profiles.md
+  basketball-streetball.md
   basketball-receiving.md
   basketball-legality.md
   sports-aliases.md

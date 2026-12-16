@@ -40,3 +40,11 @@
 
 ## v0.2 接球与特色动作规则更新
 参见 [basketball-legality.md](basketball-legality.md) 的 FIBA 2026 第24、25条、NBA Rule 10 XIII 与官方判例索引。街球俗称不作为官方技术分类或规则依据；所有新增条目是文本编排，尚未实机生成。
+
+
+## v0.3 后卫动作与规则资料
+- [NBA Crawford Shake and Bake](https://www.nba.com/watch/video/jamal-crawford-shake-and-bake-in-2008)、[NBA背后变向](https://www.nba.com/watch/video/jamal-crawford-behind-the-back-move-compilation)、[LA Times 动作说明](https://www.latimes.com/sports/la-xpm-2013-jan-24-la-sp-jamal-crawford-box-20130124-story.html)：确认招牌动作与典型胯下接背后机制；不声称已逐帧分析所有变体。
+- [NBA Wade Euro-Step](https://www.nba.com/watch/video/signature-move-dwyane-wade-euro-step-mix)、[Miami Heat Wade pumpfake](https://www.nba.com/heat/news/coup-the-dwyane-wade-bamboozle-club)。
+- [NBA Rose回顾](https://www.nba.com/news/a-dozen-roses-12-of-derrick-roses-best-career-games)、[NBA Rose变向终结](https://www.nba.com/watch/video/2017/10/10/20171010-handle-night-hotn)。
+- [NBA Jason Williams肘传](https://www.nba.com/watch/video/jason-williams-elbow-pass-in-the-2000-rising-stars-game)、[NBA Smitty](https://www.nba.com/watch/video/the-association-isaiah-thomas-breaks-down-the-art-of-the-smitty)。
+- 其他球星直接资料见 basketball-signatures.md 各条，B类为风格参考而非已核验招牌。 [正式FIBA 3×3](https://fiba3x3.basketball/en/rules.html) 与 [FIBA街球传统背景](https://www.fiba.basketball/en/news/fcom-3x3-v2-inside-fiba-3x3-rules-of-the-game)；街球宽松档位为本项目的创作约定，非统一判罚标准。
