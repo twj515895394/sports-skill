@@ -37,3 +37,6 @@
 | RULE-F | [IFAB Laws of the Game](https://www.theifab.com/laws/latest/offside/) / [fouls](https://www.theifab.com/laws/latest/fouls-and-misconduct/) | 越位、手球、犯规；按比赛版本查阅 |
 
 外部模型与 prompt skill 的来源及局限见 [resources.md](resources.md)。未来增补时优先教练、赛事组织、俱乐部、专业生物力学论文；球星归属优先有明确视频或官方描述的来源。观察视频仅在实际可访问且已检查的情况下标注已核验。记录来源URL、发布日期（如有）、核查日期与实际支持的主张。参考素材授权须独立确认，不随链接自动授予使用或再分发权。
+
+## v0.2 接球与特色动作规则更新
+参见 [basketball-legality.md](basketball-legality.md) 的 FIBA 2026 第24、25条、NBA Rule 10 XIII 与官方判例索引。街球俗称不作为官方技术分类或规则依据；所有新增条目是文本编排，尚未实机生成。

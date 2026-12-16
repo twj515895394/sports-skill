@@ -1,8 +1,8 @@
 ---
 name: sports-skill
-description: "Design, explain, combine and validate realistic sports movements and AI video prompts. Use for basketball, football/soccer, 球类运动, 篮球运球投篮扣篮, 足球过人射门, famous signature moves, sports choreography, motion references, physical ball trajectories, and video prompt repair; model-independent with optional MiniMax H3 and Seedance adapters."
+description: "Design, explain, combine and validate realistic sports movements and AI video prompts. Use for basketball, football/soccer, 球类运动, 篮球运球投篮扣篮接球, SOMA步, 拜佛, 山姆高德, 街球脚步, 足球过人射门, famous signature moves, sports choreography, motion references, physical ball trajectories, and video prompt repair; model-independent with optional MiniMax H3 and Seedance adapters."
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
   language: "zh-CN/en"
 ---
 
@@ -19,6 +19,9 @@ metadata:
 | 篮球控球、过人、脚步 | [basketball-handling](references/basketball-handling.md) |
 | 篮球投篮、扣篮、篮下终结 | [basketball-shooting](references/basketball-shooting.md) |
 | 篮球传接球、防守、多人 | [basketball-team](references/basketball-team.md) |
+| 篮球街球、花式、特色脚步 | [basketball-advanced](references/basketball-advanced.md), [basketball-legality](references/basketball-legality.md) |
+| 篮球接球、收球、无球切入、接球进攻 | [basketball-receiving](references/basketball-receiving.md), [basketball-legality](references/basketball-legality.md) |
+| 俗称、网络术语、动作别名 | [sports-aliases](references/sports-aliases.md)，再读对应动作 |
 | 篮球组合、招牌动作 | [basketball-combos](references/basketball-combos.md), [basketball-signatures](references/basketball-signatures.md)，再读所引用的原子所在文件 |
 | 足球控球、盘带、过人 | [football-dribbling](references/football-dribbling.md) |
 | 足球射门、任意球、点球、头球 | [football-finishing](references/football-finishing.md) |
@@ -43,7 +46,7 @@ metadata:
 4. 形成运动状态链：初态→预备→支撑/发力→接触→球路/对手反应→随动→制动/落地→末态。组合必须连接上一动作末态与下一动作初态，保持单一球、合法球权、手脚及场地方向。
 5. 构造镜头：优先全身/中全景同框看清脚步、球、接触及目标。确有叙事需求才切镜；不让特写掩盖关键接触。给出与用户时长匹配的连续时间段，避免为炫技过载。
 6. 输出：简洁说明（动作名/选择理由/关键机制），然后自然语言视频提示词；可选时序分段、声音、针对性的负面约束、模型适配。纯知识查询不用附视频提示词。
-7. 按 qc 逐项自检；发现球权、步法、触球、空间或镜头问题先修复。未实跑模型不声称生成成功，区分文本 QC 与视频实测。
+7. 篮球比赛动作（尤其接球、收球、脚步、假投与组合）必须读 basketball-legality 并核对控制球和落脚事件；默认采用 FIBA/NBA 共同允许的保守版本。组合中重叠 ID 是同一动作的细化，不重复执行。按 qc 逐项自检；发现球权、步法、触球、空间或镜头问题先修复。未实跑模型不声称生成成功，区分文本 QC 与视频实测。
 
 ## 3. Non-negotiable constraints
 

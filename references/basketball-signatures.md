@@ -24,3 +24,5 @@
 | Chris Paul 保罗 / 挡拆急停 | BT07, BS04 | 利用掩护观察防守，急停中投或传球 | B |
 | Luka Dončić 东契奇 / 变速后撤 | BH06, BS05 | 改节奏吸引防守，合法后撤形成空位 | B |
 | Jack Sikma 西克马 / 后转身面筐 | BH17, BS02 | 低位反向转身面筐再投或突破 | A NBA-1 |
+| God Shammgod 山姆高德 / 推球异手拉回变向 | BA03, BA19 | 先一手向外推出，异手从上侧拉拍回另一边；不是托球横移 | A [Dallas Mavericks](https://www.nba.com/mavs/godshammgod) |
+| Rajon Rondo 隆多 / 假传上篮 | BA17, BA18 | 球移向传球方向但不释放，保持合法步点后终结；按参考选择动作 | B |

@@ -8,6 +8,8 @@ ROOT = Path(__file__).resolve().parents[1]
 REF = ROOT / "references"
 errors = []
 prefixes = {
+    "BA": ("basketball-advanced.md", 30),
+    "BR": ("basketball-receiving.md", 32),
     "BH": ("basketball-handling.md", 24),
     "BS": ("basketball-shooting.md", 33),
     "BT": ("basketball-team.md", 18),
@@ -35,8 +37,9 @@ combos = set()
 for prefix, name in (("BC", "basketball-combos.md"), ("FC", "football-combos.md")):
     path = REF / name
     rows = re.findall(r"^\| (" + prefix + r"\d{2,}) .+$", path.read_text(encoding="utf-8"), re.M)
-    if len(rows) < 18:
-        errors.append(f"{prefix}: below initial baseline 18")
+    minimum = 34 if prefix == "BC" else 18
+    if len(rows) < minimum:
+        errors.append(f"{prefix}: below baseline {minimum}")
     for combo in rows:
         if combo in combos:
             errors.append(f"Duplicate {combo}")
@@ -52,7 +55,7 @@ for path in [ROOT / "SKILL.md", ROOT / "README.md", *REF.glob("*.md")]:
         target = target.split("#", 1)[0]
         if target and not (path.parent / target).exists():
             errors.append(f"Broken link {path.name}: {target}")
-    for token in set(re.findall(r"\b(?:BH|BS|BT|FD|FS|FT|BC|FC)\d{2,}\b", content)):
+    for token in set(re.findall(r"\b(?:BA|BR|BH|BS|BT|FD|FS|FT|BC|FC)\d{2,}\b", content)):
         if token not in actions | combos:
             errors.append(f"Unknown action/combination {token} in {path.name}")
 for path in REF.glob("*.md"):
@@ -64,7 +67,7 @@ for name in ("basketball-signatures.md", "football-signatures.md"):
     if len(rows) < 20:
         errors.append(f"{name}: below initial 20 signatures")
     for row in rows:
-        if not re.search(r"\b(?:BH|BS|BT|FD|FS|FT)\d{2,}\b", row):
+        if not re.search(r"\b(?:BA|BR|BH|BS|BT|FD|FS|FT)\d{2,}\b", row):
             errors.append(f"No action reference in {name}: {row[:60]}")
 if errors:
     print("\n".join(errors))
