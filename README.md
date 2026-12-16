@@ -1,5 +1,62 @@
 # Sports Skill / 运动动作导演 Skill
 
-A model-independent sports motion and video-prompt knowledge base. Initial scope: basketball and association football (soccer). The Agent Skills entry point is `SKILL.md`; sport-specific references are loaded on demand.
+一个模型无关、可逐步扩展的运动动作知识库与 AI 视频提示词 Skill。不是固定的提示词集合：先检索真实运动技术，再拆解动作、组合成可读的动作链，并根据实际平台适配输出。
 
-面向 AI 视频生成的多运动动作知识库，首期聚焦篮球和足球。动作知识独立于视频模型，按需加载运动、动作类别、组合、镜头与质量检查资料。
+A model-independent Agent Skill for sports action research, biomechanics-inspired visual decomposition, choreography, video prompts and quality checks. Initial coverage: basketball and association football (soccer).
+
+## Current coverage / 首期范围
+
+| 运动 | 基础及高级原子 | 组合 | 球星动作/风格索引 |
+|---|---:|---:|---:|
+| 篮球 Basketball | 75 | 18 | 20 |
+| 足球 Football | 79 | 18 | 20 |
+| 合计 Total | 154 | 36 | 40 |
+
+篮球：控运/脚步24、投篮/终结33、传接与防守18。足球：盘带过人28、射门终结26、传接与防守25。部分球员风格索引为B类，尚未逐项核验；动作条目是文本知识，尚未在视频模型实际渲染验收。
+
+## Install / 安装
+```bash
+npx skills add https://github.com/twj515895394/sports-skill
+```
+也可将本仓库克隆到 Agent 支持的技能目录下，目录名为 sports-skill，根入口 [SKILL.md](SKILL.md)。安装器是否支持根目录技能由客户端版本决定；必要时使用客户端文档的本地安装方式。无需安装额外模型或 Python 才能使用文本 Skill。
+
+## Progressive disclosure
+```text
+SKILL.md
+references/
+  basketball-handling.md
+  basketball-shooting.md
+  basketball-team.md
+  basketball-combos.md
+  basketball-signatures.md
+  football-dribbling.md
+  football-finishing.md
+  football-team.md
+  football-combos.md
+  football-signatures.md
+  motion-grammar.md
+  video-directing.md
+  model-adapters.md
+  qc.md
+  resources.md
+  sources.md
+  examples.md
+  extension.md
+scripts/
+  validate.py
+```
+
+入口按运动/任务选择文件；默认输出模型无关描述，指定 H3、Seedance 等时再适配。其他运动可按 extension 规范追加。
+
+## Usage / 用法
+- “给我设计一个篮球一对一，艾弗森式体前变向接左手上篮，8秒写实，H3。”
+- “足球右路内切远角射门，像罗本的技术风格，不要复刻本人。”
+- “我不懂足球，帮我选3–5种好看的过人接射门方案。”
+- “这段运球视频有球体瞬移，帮我检查提示词并修复。”
+- “搜H3适合运动的LoRA，给我候选、兼容性和A/B测试方法。”
+
+## Verification
+```bash
+python3 scripts/validate.py
+```
+静态检查引用、动作ID、数量及路由；不能替代人体/球路视频实测或赛事规则核验。来源见 [sources](references/sources.md)，LoRA和外部资源见 [resources](references/resources.md)。本仓库只含知识与说明，不分发第三方模型权重或视频素材。

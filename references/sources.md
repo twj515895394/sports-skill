@@ -1,0 +1,39 @@
+# 来源与证据 / Sources
+
+核查日期 2026-12-16。动作条目为基于运动技术与视频可读性整理的原创动作分解；没有逐句抄录上游内容。来源为类别基础及直接归属参考，而非声称每个条目都由相应页面逐项实测或官方认证。球员索引A/B等级见各文件。用户要求精确比赛规则或球员真实动作复现时，需核对当前赛事及参考视频。
+
+## 标准与篮球
+| ID | 来源 | 用途 |
+|---|---|---|
+| SPEC-1 | [Agent Skills specification](https://agentskills.io/specification) | 标准入口、按需加载 |
+| BASK-1 | [USA Basketball foundational player skills](https://www.usab.com/skills-drills-players-foundational) | 控球、传接、投篮、脚步 |
+| BASK-2 | [USA Basketball coaching curriculum](https://www.usab.com/news/2025/10/usa-basketball-coaching-guidebook-player-development-curriculum) | 运动技能分类、基础到高级 |
+| BASK-3 | [Jr. NBA starter plans](https://jr.nba.com/basketball-practice-plans/starter/) | 基本运球、上篮、急停 |
+| BASK-4 | [Jr. NBA rookie plans](https://jr.nba.com/basketball-practice-plans/rookie/) | 组合运球、收球与投篮 |
+| BASK-5 | [Jr. NBA footwork](https://jr.nba.com/faq/footwork-conditioning/) | 跳停、中枢、试探步 |
+| BASK-6 | [USA Basketball advanced footwork](https://www.usab.com/play/player-resources/skills-drills-players-advanced-footwork) | 高级脚步与抛投 |
+| RULE-B | [FIBA official basketball rules](https://about.fiba.basketball/en/our-sport/official-basketball-rules) | 按实际赛事核对合法步法、运球及接触 |
+| NBA-1 | [NBA Jack Sikma reverse pivot and signature moves](https://www.nba.com/news/hall-fame-presser-jack-sikma-pivot) | 多位球员招牌动作归属 |
+| NBA-2 | [NBA Hardaway and Ginóbili](https://www.nba.com/news/remembering-tim-hardaway-manu-ginobili-lindsay-whalen-and-swin-cash) | 杀手双变向、欧洲步等 |
+| NBA-3 | [NBA Jordan fadeaway](https://www.nba.com/watch/video/michael-jordans-signature-move-the-fadeaway) | 乔丹后仰 |
+
+## 足球
+| ID | 来源 | 用途 |
+|---|---|---|
+| FIFA-1 | [FIFA dribbling past defender and scoring](https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/finishing-dribbling-past-the-defender-and-scoring.php) | 1v1、首触、终结 |
+| FIFA-2 | [FIFA feinting and finishing](https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/11finishing-exercise-feinting-and-finishing.php) | 假动作与射门空间 |
+| FIFA-3 | [FIFA Cruyff turn](https://www.fifa.com/en/tournaments/mens/worldcup/articles/johan-cruyff-turn-netherlands-1974) | 1974招牌转身 |
+| FIFA-4 | [FIFA Maradona dribbles](https://www.fifa.com/en/articles/dribbles-diego-maradona-1982-1986-1990-1994) | 变速、护球、身体假动作 |
+| FIFA-5 | [FIFA Messi movement masterclass](https://www.fifa.com/en/watch/aJmO0BMJTEOAuHgIPvPf5Q) | 运动风格参考入口，未逐帧核验 |
+| FIFA-6 | [FIFA directing the first touch](https://www.fifatrainingcentre.com/en/practice/elite-sessions/in-possession/directing-the-ball-with-the-first-touch.php) | 首触与接球、后续动作 |
+| FIFA-7 | [FIFA finishing offering to receive](https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/finishing-offering-to-receive-and-score.php) | 跑位、接球、射门 |
+| FA-1 | [England Football Learning finishing techniques](https://learn.englandfootball.com/articles-and-resources/coaching/resources/2022/Different-finishing-techniques-in-football) | 脚背、内侧、凌空等终结方式 |
+| FA-2 | [England Football Learning finishing](https://learn.englandfootball.com/articles-and-resources/coaching/resources/2022/What-is-finishing-in-football) | 射门类别和技术原则 |
+| SG-1 | [ActiveSG football shooting](https://www.activesgcircle.gov.sg/learn/football/how-to-shoot-in-football) | 脚背、挑射等 |
+| CLUB-1 | [CF Montréal skill moves](https://fe-en.mtl-prd.deltatre.digital/news/skill-moves) | 牛尾巴、马赛回旋、克鲁伊夫转身的俱乐部介绍 |
+| UEFA-1 | [UEFA Panenka penalty](https://www.uefa.com/uefaeuro/history/news/0253-0d7d2111437a-04b4248f94f0-1000--the-man-/) | 1976勺子点球 |
+| UEFA-2 | [UEFA Quaresma training ground](https://www.uefa.com/uefachampionsleague/news/01d3-0e7041e54a2a-bb7f61a70aee-1000--join-quaresma-on-the-training-ground/) | 外脚背招牌技术 |
+| BUND-1 | [Bundesliga positions explained](https://www.bundesliga.com/en/faq/all-you-need-to-know-about-soccer/soccer-positions-explained-names-numbers-and-what-they-do-10569) | 罗本右路内切左脚射门 |
+| RULE-F | [IFAB Laws of the Game](https://www.theifab.com/laws/latest/offside/) / [fouls](https://www.theifab.com/laws/latest/fouls-and-misconduct/) | 越位、手球、犯规；按比赛版本查阅 |
+
+外部模型与 prompt skill 的来源及局限见 [resources.md](resources.md)。未来增补时优先教练、赛事组织、俱乐部、专业生物力学论文；球星归属优先有明确视频或官方描述的来源。观察视频仅在实际可访问且已检查的情况下标注已核验。记录来源URL、发布日期（如有）、核查日期与实际支持的主张。参考素材授权须独立确认，不随链接自动授予使用或再分发权。
