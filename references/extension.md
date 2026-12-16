@@ -16,3 +16,6 @@
 
 ## 摄影模块扩展
 新增运动可根据实际需求建立该运动专属的 camera-angles、camera-movement、cinematography、shot-sequences、camera-qc 和 sound-design，采用稳定编号及独立路由；复用 interaction-mode 的AUTO/INTERACTIVE，不重复维护交互协议。足球当前暂用通用规则，独立摄影模块尚未实现。新增专项摄影方案必须区分真实比赛机位限制与电影编排拍摄，保留接触点和运动轨迹，并增加竖屏、跨轴、模型格式与音效回归案例。
+
+## 连续性扩展
+所有新运动共享 motion-continuity：逐项检查硬前置与可选铺垫、运动桥接、对手独立反应和共享事件时钟。根据运动特性建立专项前置矩阵、对抗动作、连续性QC与回归，不复制篮球规则。新增技术条目须包含初态、必要空间和接续条件。

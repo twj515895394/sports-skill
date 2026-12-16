@@ -1,6 +1,6 @@
 # 篮球：传接、防守与多人动作 / Passing, defense & team actions
 
-多人镜头先锁定阵营、球权、进攻篮筐和防守位置。一个镜头优先表现一轮事件。
+多人镜头先锁定阵营、球权、进攻篮筐和防守位置。防守技术变体见 [basketball-defense](basketball-defense.md)，双人/多人攻防按 [basketball-offense-defense-causality](basketball-offense-defense-causality.md) 共同时钟编排。一个镜头优先表现一轮事件。
 
 每条为一种视觉动作实现，不是唯一技术标准。左右可镜像，但同一条动作链必须统一手脚。动作说明为原创综合整理，来源见 [sources](sources.md)。
 

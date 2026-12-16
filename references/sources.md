@@ -55,3 +55,8 @@
 - [Behind the scenes with the Raptors broadcast crew](https://www.orilliamatters.com/local-sports/swish-go-behind-the-scenes-with-the-raptors-broadcast-crew-8024333)：职业篮球转播主机位、slash、tight与手持机位及现场声参考。
 - [Adobe: 180-degree rule](https://www.adobe.com/ph_fil/creativecloud/video/discover/what-is-the-180-degree-rule.html)、[Filmmakers Academy: Camera Composition](https://www.filmmakersacademy.com/blog-camera-180-degree-rule/)：摄影轴线与剪辑空间连续性参考。
 - 本仓库的8类机位、12种运镜、5套风格和8套分镜是面向AI视频的原创编排建议，不是NBA官方固定摄像机参数，也不代表特定视频模型已实测有效。交互模式为项目自定义协议。核查日期 2026-12-16。
+
+## v0.5 攻防、铺垫与连续性参考
+- [FIBA WABC Level 1](https://assets.fiba.basketball/image/upload/documents-corporate-wabc-coaching-level-manuals-level-1-eng.pdf#page=146)：持球防守、横向脚步与站位；[USA Basketball Guarding the Dribbler](https://www.usab.com/news/2014/01/guarding-the-dribbler)：引导持球者与封堵路线。
+- [FIBA WABC Level 2 高级运球](https://assets.fiba.basketball/image/upload/documents-corporate-wabc-coaching-manual-level-2-eng.pdf#page=134)：变速、横向运球与改变方向；[Jr. NBA Starter](https://jr.nba.com/basketball-practice-plans/starter/page/2/)：三威胁及基础运球。
+- 上述来源支持一般篮球技术原则；BD/BF/BJ分类、双人状态链与前置矩阵为原创视频编排，非官方标准分类、逐项动作认证或运动仿真。未逐帧核验所有球星变体，未实测新提示词。核查日期2026-12-16。

@@ -27,3 +27,6 @@
 
 ## 篮球规则档位优先级
 篮球先按 basketball-rule-profiles.md 确定正式比赛、正式3×3、非正式街球或纯花式表演。本文所有“合法”与“不得额外步”的比赛约束，以所选档位为准；明确允许的街球变体可保留，不把违反正式规则误称正式合法。球体轨迹、接触点、人体力学和空间连续性要求不变。
+
+## v0.5 连续性优先
+生成视频前读 [motion-continuity](motion-continuity.md)，所有参与者共用事件时钟。篮球按 [basketball-offense-defense-causality](basketball-offense-defense-causality.md) 编排对手主动反应与相对位置，按 [basketball-action-transitions](basketball-action-transitions.md) 验证动作共享事件；先验证运动再设计镜头。不得把攻防分别写成互不衔接的长段。

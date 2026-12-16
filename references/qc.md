@@ -45,3 +45,6 @@
 
 ## v0.4 摄影与交互质量闸门
 所有篮球视频提示词执行 [basketball-camera-qc](basketball-camera-qc.md)；检查全身关键脚步、球路、双人遮挡、场外机位可行性、同侧轴线、画幅、切镜状态、节奏及Foley同步。按 [interaction-mode](interaction-mode.md) 保留用户LOCKED决策，AUTO不强制确认，INTERACTIVE不询问已确定或授权项；完成后输出自然语言成品。模型适配不得把单镜头节拍转换成多个镜头。没有实际生成视频，仅可报告文本检查。
+
+## v0.5 技巧前置、动作连续性与双人攻防闸门
+先执行 [motion-continuity](motion-continuity.md)，篮球逐项执行 [basketball-action-prerequisites](basketball-action-prerequisites.md) 与 [basketball-continuity-qc](basketball-continuity-qc.md)，通过后才编排摄影。确认每个核心技术的硬前置与可选铺垫；前置必须改变球态、空间、速度、支撑或防守重心，不机械堆叠运球。拜佛及三威胁按 [basketball-deception](basketball-deception.md) 区分未运持球与活球，换手后的上升反弹可共享假投和启动。多角色共享事件时钟；防守者有独立意图、位置、支撑、朝向、速度与可见触发；失位、被骗起跳、过冲、踉跄、晃倒须有因果及恢复，按用户指定结果选择。完全落后不可无依据重新封路。第二步落脚与起跳等共享事件不重复执行。消除无意义停顿而保留战术节奏。模型适配后复核；不为稳定性擅改用户锁定人物、动作、终结。实际视频观察与推断分开。

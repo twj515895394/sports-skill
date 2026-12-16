@@ -8,6 +8,8 @@ ROOT = Path(__file__).resolve().parents[1]
 REF = ROOT / "references"
 errors = []
 prefixes = {
+    "BD": ("basketball-defense.md", 26),
+    "BF": ("basketball-deception.md", 15),
     "BG": ("basketball-guard-moves.md", 18),
     "BX": ("basketball-streetball.md", 6),
     "BA": ("basketball-advanced.md", 30),
@@ -66,6 +68,11 @@ for prefix, (name, minimum) in camera_specs.items():
             errors.append(f"Duplicate camera ID {camera_id}")
         camera_ids.add(camera_id)
 
+transition_path = REF / "basketball-action-transitions.md"
+transition_rows = re.findall(r"^\| (BJ\d{2,}) .+$", transition_path.read_text(encoding="utf-8"), re.M) if transition_path.is_file() else []
+transition_ids = set(transition_rows)
+if len(transition_ids) < 20 or len(transition_rows) != len(transition_ids):
+    errors.append("Missing or duplicate basketball transition IDs")
 skill = (ROOT / "SKILL.md").read_text(encoding="utf-8")
 if not skill.startswith("---\nname: sports-skill\n") or "\ndescription:" not in skill:
     errors.append("Invalid skill entry metadata")
@@ -79,10 +86,13 @@ for path in [ROOT / "SKILL.md", ROOT / "README.md", *REF.glob("*.md")]:
         target = target.split("#", 1)[0]
         if target and not (path.parent / target).exists():
             errors.append(f"Broken link {path.name}: {target}")
+    for transition_id in set(re.findall(r"\bBJ\d{2,}\b", content)):
+        if transition_id not in transition_ids:
+            errors.append(f"Unknown transition ID {transition_id} in {path.name}")
     for camera_id in set(re.findall(r"\b(?:CA|CM|CP|CS)\d{2,}\b", content)):
         if camera_id not in camera_ids:
             errors.append(f"Unknown camera ID {camera_id} in {path.name}")
-    for token in set(re.findall(r"\b(?:BG|BX|BA|BR|BH|BS|BT|FD|FS|FT|BC|FC)\d{2,}\b", content)):
+    for token in set(re.findall(r"\b(?:BF|BD|BG|BX|BA|BR|BH|BS|BT|FD|FS|FT|BC|FC)\d{2,}\b", content)):
         if token not in actions | combos:
             errors.append(f"Unknown action/combination {token} in {path.name}")
 for path in REF.glob("*.md"):
@@ -94,9 +104,9 @@ for name in ("basketball-signatures.md", "football-signatures.md"):
     if len(rows) < 20:
         errors.append(f"{name}: below initial 20 signatures")
     for row in rows:
-        if not re.search(r"\b(?:BG|BX|BA|BR|BH|BS|BT|FD|FS|FT)\d{2,}\b", row):
+        if not re.search(r"\b(?:BF|BD|BG|BX|BA|BR|BH|BS|BT|FD|FS|FT)\d{2,}\b", row):
             errors.append(f"No action reference in {name}: {row[:60]}")
 if errors:
     print("\n".join(errors))
     sys.exit(1)
-print(f"PASS: {len(actions)} action IDs, {len(combos)} combo IDs, {len(camera_ids)} camera IDs, {len(list(REF.glob('*.md')))} reference files; links and root routes checked.")
+print(f"PASS: {len(actions)} action IDs, {len(combos)} combo IDs, {len(camera_ids)} camera IDs, {len(transition_ids)} transition IDs, {len(list(REF.glob('*.md')))} reference files; links and root routes checked.")

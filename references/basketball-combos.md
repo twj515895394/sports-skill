@@ -1,5 +1,7 @@
 # 篮球组合库 / Basketball combos
 
+v0.5：本表是候选动作序列，不是可直接生成的完整动作脚本。每个箭头先按 [basketball-action-transitions](basketball-action-transitions.md) 验证共享球态/支撑/动力；有对手时必须按 [basketball-offense-defense-causality](basketball-offense-defense-causality.md) 设计双方路线与主动响应。若完全摆脱后无真实防守威胁，不再堆叠过人；用户锁定后续技术时反向调整前一拍的防守相对位置。动作重叠只执行一次。
+
 按动作 ID 读取相应原子，不要只输出动作名。下述组合是可生成的编排示例，不保证实战成功。右手示例可整体镜像。活球→收球→出手后不能无故回到运球。
 
 | 组合 ID / 名称 | 动作链与状态变化 | 对手与镜头重点 |
