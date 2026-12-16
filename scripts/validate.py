@@ -106,6 +106,11 @@ for name in ("basketball-signatures.md", "football-signatures.md"):
     for row in rows:
         if not re.search(r"\b(?:BF|BD|BG|BX|BA|BR|BH|BS|BT|FD|FS|FT)\d{2,}\b", row):
             errors.append(f"No action reference in {name}: {row[:60]}")
+
+for required in ("basketball-reaction-windows.md", "basketball-visual-signatures.md", "basketball-scoring-ball-lifecycle.md", "prompt-delivery-contract.md"):
+    if not (REF / required).is_file():
+        errors.append(f"Missing v0.6 required module: {required}")
+
 if errors:
     print("\n".join(errors))
     sys.exit(1)

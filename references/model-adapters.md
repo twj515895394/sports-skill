@@ -18,7 +18,7 @@ npx skills add https://github.com/MiniMax-AI/MiniMax-H3 --skill h3-prompt-writin
 | Ref2VA 全参考 | 明确每一张图/视频/音频的功能：人物、场地、运动参考或风格；参考运动与身份独立 |
 
 基础模式按官方顺序：integrated_multimodal_description、overall_soundscape、non_diegetic_music。首帧/尾帧模式另按官方 base-en.txt 添加其要求的首行对齐说明。首个 [Shot 1] 不加镜头切换时戳；后续切镜如 [Shot 2] At 00:03.500，时间必须递增且不超出目标时长；单镜头内部用自然语言阶段过渡，不把动作节拍误写成切镜。
-Ref2VA 依官方 ref-en.txt 使用六个字段：subject_definitions、summary、retention_analysis、detailed_description、overall_soundscape、non_diegetic_music。引用素材用当前官方规定的标签，不虚构未提交的参考。若已安装官方 skill，委托它做最终格式化并再次检查运动状态账本。
+Ref2VA 依官方 ref-en.txt 使用六个字段：subject_definitions、summary、retention_analysis、detailed_description、overall_soundscape、non_diegetic_music。引用素材用当前官方规定的标签，不虚构未提交的参考。若已安装官方 skill，可委托它做保真最终格式化，但必须传入完整原稿及 [prompt-delivery-contract](prompt-delivery-contract.md)，禁止其删减、简化、总结或替换原始描述；拿回适配结果后逐事件检查原文语义，恢复遗漏。summary字段不代替详细正文。
 
 ### T2VA 8-second basketball example
 ```text
@@ -38,4 +38,7 @@ non_diegetic_music: N/A
 不自动将 LoRA 写进提示词，不把通用动作 LoRA 称为球类专用。先从 resources.md 查原作者、base checkpoint、支持模式、目标模块、版本、推荐权重、许可和兼容性。加速权重不是动作修复；风格迁移不是体育动作学习。建立 baseline 再单变量比较 LoRA；工作流不能仅凭 H3 名称推断可加载。
 
 ## v0.5 动作与攻防适配
-模型格式化不得拆散共享反弹、攻防响应及支撑事件。最终提示词按实际时间交织双方动作和相对路线，保留必要铺垫、核心动作、终结与恢复；压缩背景和冗余约束，不将内部ID/状态表直接作为模型输入。单镜头的动作拍点不是切镜，未指定具体模型仍输出通用成品。
+模型格式化不得拆散共享反弹、攻防响应及支撑事件。最终提示词按实际时间交织双方动作和相对路线，保留必要铺垫、核心动作、终结与恢复；初次撰写避免无关重复，但不允许下游压缩或删减已输出的任何描述；不将内部ID/状态表直接作为模型输入。单镜头的动作拍点不是切镜，未指定具体模型仍输出通用成品。
+
+## v0.6 强制保真
+任何下游技能遵循 [prompt-delivery-contract](prompt-delivery-contract.md)，保留全部描述、事件顺序、攻防反应窗口、技术视觉指纹、球路及声音；H3单Shot可包含完整详细多段自然语言。平台有硬限制时保留完整原稿并报告冲突，不静默截断。

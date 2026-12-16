@@ -48,3 +48,6 @@
 
 ## v0.5 技巧前置、动作连续性与双人攻防闸门
 先执行 [motion-continuity](motion-continuity.md)，篮球逐项执行 [basketball-action-prerequisites](basketball-action-prerequisites.md) 与 [basketball-continuity-qc](basketball-continuity-qc.md)，通过后才编排摄影。确认每个核心技术的硬前置与可选铺垫；前置必须改变球态、空间、速度、支撑或防守重心，不机械堆叠运球。拜佛及三威胁按 [basketball-deception](basketball-deception.md) 区分未运持球与活球，换手后的上升反弹可共享假投和启动。多角色共享事件时钟；防守者有独立意图、位置、支撑、朝向、速度与可见触发；失位、被骗起跳、过冲、踉跄、晃倒须有因果及恢复，按用户指定结果选择。完全落后不可无依据重新封路。第二步落脚与起跳等共享事件不重复执行。消除无意义停顿而保留战术节奏。模型适配后复核；不为稳定性擅改用户锁定人物、动作、终结。实际视频观察与推断分开。
+
+## v0.6 最终完整性强制验收
+先检查 [basketball-reaction-windows](basketball-reaction-windows.md) 的同次反弹、响应开始、利用窗口和恢复；有球员被骗起跳时进攻必须在其恢复前利用真实空间，不能等待表演完成。检查 [basketball-visual-signatures](basketball-visual-signatures.md) 的独特视觉动作和 [basketball-scoring-ball-lifecycle](basketball-scoring-ball-lifecycle.md) 的实际释放、飞行、碰撞、过网/失投及独立落地。动作名不代替机制。成品必须完整详细，执行 [prompt-delivery-contract](prompt-delivery-contract.md)：下游不得删减、简化、弱化或替换任何已输出描述；模型适配后逐事件比对并恢复遗漏，有硬限制报告且保留完整原稿。早期QC中的“简化”仅指首次编排时解决真实时长/动作冲突的方案或用户授权的修复，不授权任何下游删减成品。

@@ -34,3 +34,6 @@
 
 ## v0.5 先运动后摄影
 先完成 [motion-continuity](motion-continuity.md) 与篮球 [basketball-continuity-qc](basketball-continuity-qc.md)，再根据实际攻防路线选择镜头。铺垫与核心动作可同拍；防守转髋、失衡、恢复与主角共享时钟。避免镜头或慢动作迫使运动停顿。晃倒或被骗起跳时保留关键支撑和落地，不能用切镜隐藏原因。
+
+## v0.6 终结与交付
+所有篮球终结使用 basketball-scoring-ball-lifecycle.md，保留技术视觉指纹及完整球路；有攻防时使用 basketball-reaction-windows.md。最终详细成品遵循 [prompt-delivery-contract](prompt-delivery-contract.md)，任何下游导演/格式化技能不得擅自删减、简化或替换描述。

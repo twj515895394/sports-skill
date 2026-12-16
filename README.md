@@ -14,6 +14,14 @@ A model-independent Agent Skill for sports action research, biomechanics-inspire
 
 篮球：控运/脚步24、投篮/终结33、传接与防守18、特色脚步/街球30、接球与无球进攻32、后卫特色18、街球/表演6、防守专项状态与变体26、假动作及三威胁变体15（原有BT防守动作不重复新增）。v0.3.0 支持正式、正式3×3、非正式街球和花式表演四种规则档位；球星索引为技术/风格条目数，同一球员可有多条。v0.2.0 新增比赛合法性规则与中英文俗称映射；南斯拉夫步正式档位只收录合法替代，计作一个检索及替代条目，并非独立标准技术。足球：盘带过人28、射门终结26、传接与防守25。部分球员风格索引为B类，尚未逐项核验；动作条目是文本知识，尚未在视频模型实际渲染验收。
 
+## v0.6.0 / 瞬时攻防、终结球路与完整提示词交付
+
+- 活球拜佛：同次反弹内短促肩眼欺骗、手在球上侧、立即前拍；禁止托举停球等待。
+- 共享攻防反应窗口、动作重叠与优势累积；所有高级技巧必须保留独有视觉机制。
+- 终结球路：空心、擦板、触框、扣篮、失投、盖帽等明确分支；完整出手、实际接触、入框穿网或反弹及独立落地。
+- 全运动成品默认完整详细；跨技能严格保真，禁止下游删减、简化、概括或替换描述。模型硬限制须报告并保留完整原稿；合同不是第三方权限锁。
+- 动作数量不变；针对第二次用户视频测试新增回归，尚未实机验证本版本。
+
 ## v0.5.0 / 双人攻防与动作连续性
 
 - 通用运动连续性协议：共享事件时钟、状态桥接、动量、球态、支撑、消除无意义停顿。
@@ -66,6 +74,10 @@ references/
   basketball-momentum-physics.md
   basketball-offense-defense-causality.md
   basketball-action-timing.md
+  basketball-reaction-windows.md
+  basketball-visual-signatures.md
+  basketball-scoring-ball-lifecycle.md
+  prompt-delivery-contract.md
   basketball-continuity-qc.md
   video-directing.md
   interaction-mode.md
